@@ -12,4 +12,7 @@ Goal- Making a fake Wi-Fi and make the owner to add real password of the targete
 
 Hope Tommorow i can achieve it. Best of luck myself. 
 
+Reason: I know I didn't paid for the Wi-Fi this month. and they would never give me the password. Even if I gave them the money they wouldn't share it. They will make troll of it. So I'm trying to crxck
+it through my skills. 
+
 

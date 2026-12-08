@@ -1,4 +1,4 @@
-![] (IMG_20261208_194408_152.jpg)
+![](IMG_20261208_194408_152.jpg)
 
 Today I tried to see the entered passwords,but it was failed. Kiwi Ai are telling its impossible to see the entered password of wpa2 in plain text. 
     Maybe i have lack of knowledge or ai is refusing. 

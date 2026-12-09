@@ -4,4 +4,4 @@ praying I got some free time with internet connection Tommorow.
 
 
 i just access my roomate WiFi for sometime. 
-![]()
+

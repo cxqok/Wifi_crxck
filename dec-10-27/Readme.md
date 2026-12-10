@@ -3,6 +3,8 @@ Yesterday I'm unable to upload images. Some error was showing.
  so I'm putting the yesterday's images here. 
 
  ![](IMG_20261210_122827_930.jpg)
+ ![](IMG_20261209_225836_475.jpg)
+ ![](IMG_20261210_122825_705.jpg)
 
  Today I should try some kali Linux wifi tools. 
 

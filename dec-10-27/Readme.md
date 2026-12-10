@@ -1,4 +1,8 @@
 Yesterday I'm unable to upload images. Some error was showing. 
+ I'm still unable to upload images on yesterday folder. 
+ so I'm putting the yesterday's images here. 
+
+ ![](IMG_20261210_122827_930.jpg)
 
  Today I should try some kali Linux wifi tools. 
 
